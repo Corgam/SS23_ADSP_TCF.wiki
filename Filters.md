@@ -68,7 +68,7 @@ where, `key` is a path to the variable, `operation` is the desired operation, `v
     {
       "filterSet": [
         {
-          "key":"content.coords",
+          "key":"content.location",
           "operation":"RADIUS",
           "value": {
             "center": {
