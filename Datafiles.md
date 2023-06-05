@@ -17,7 +17,7 @@ content:
 
 An example of referenced data:
 
-```
+```json
 {
   "title": "SomeData",
   "description": "Here is some nice description",
@@ -54,7 +54,7 @@ content:
     coordinates: [longitude, latitude]
 ```
 An example of not referenced data:
-```
+```json
 {
   "title": "SomeData",
   "description": "Here is some nice description",
