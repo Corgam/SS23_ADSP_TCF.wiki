@@ -60,15 +60,15 @@ content:
 {
   "title": "SomeData",
   "description": "Here is some nice description",
-  "dataType": "REFERENCED",
+  "dataType": "NOTREFERENCED",
   "tags": [
-    "test","pic"
+    "test", "pic"
   ],
   "content": {
     "data": {
       "data1": "Some data",
       "data2": "Better data"
-    }
+    },
     "location": {
       "type": "Point",
       "coordinates": [
