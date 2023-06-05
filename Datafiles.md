@@ -14,8 +14,8 @@ content:
     type: "Point",
     coordinates: [longitude, latitude]
 ```
-
-An example of referenced data:
+<details>
+  <summary>JSON Example</summary>
 
 ```json
 {
@@ -37,7 +37,7 @@ An example of referenced data:
   }
 }
 ```
-
+</details>
 
 ### Not Referenced
 This data contains data in the form of JSON Object or string:
@@ -53,7 +53,9 @@ content:
     type: "Point",
     coordinates: [longitude, latitude]
 ```
-An example of not referenced data:
+<details>
+  <summary>JSON Example</summary>
+
 ```json
 {
   "title": "SomeData",
@@ -75,3 +77,4 @@ An example of not referenced data:
     }
   }
 }
+</details>
