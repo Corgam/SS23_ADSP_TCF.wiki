@@ -72,8 +72,8 @@ where, `key` is a path to the variable, `operation` is the desired operation, `v
           "operation":"RADIUS",
           "value": {
             "center": {
-              "longitude": 45,
-              "latitude": 45 
+              "coordinates": [45,45],
+              "type": "Point"
             },
             "radius": 10
           },
