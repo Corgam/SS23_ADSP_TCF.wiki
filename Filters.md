@@ -10,10 +10,16 @@ Indifferent from the amount of filters, they need to be provided inside a JSON o
 }
 ```
 
+Both simple and boolean filters are supported.
+
+<details>
+  <summary>Example: filterSet </summary>
 
 
-### Simple filter
-In order to use a simple folder a following JSON object needs to be sent:
+</details>
+
+## Simple filter
+In order to use a simple filter, a JSON object with the following key-value pairs needs to be provided:
 ```
 key: string
 operation: <see supported operations>
@@ -39,7 +45,56 @@ where, `key` is a path to the variable, `operation` is the desired operation, `v
 ```
 </details>
 
-### Boolean concatenation
+### String operations
+- **CONTAINS** - returns data containing the specified value
+
+    <details>
+      <summary>Example: CONTAINS Filter </summary>
+    </details>
+
+- **MATCHES** - returns data the same as the specified value
+
+    <details>
+      <summary>Example: MATCHES Filter </summary>
+    </details>
+
+### Geo-data operations
+- **RADIUS** - returns all geo-data in the radius of `r` of a specific point.
+
+    <details>
+      <summary>Example: RADIUS Filter </summary>
+
+    ```json
+    {
+      "filterSet": [
+        {
+          "key":"content.coords",
+          "operation":"RADIUS",
+          "value": {
+            "center": {
+              "longitude": 45,
+              "latitude": 45 
+            },
+            "radius": 10
+          },
+          "negate": false
+        }
+      ]
+    }
+    ```
+
+
+    </details>
+
+- **AREA** - Returns all geo-data in a specified area (polygon)
+
+    <details>
+      <summary>Example: AREA Filter </summary>
+    </details>
+
+## Boolean concatenation
+
+In order to use a boolean filter, a JSON object with the following key-value pairs needs to be provided:
 
 <details>
   <summary>Example: AND filter </summary>
