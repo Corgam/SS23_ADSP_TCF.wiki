@@ -11,11 +11,40 @@ Indifferent from the number and type of filters, they all need to be inside the 
 }
 ```
 
-<details>
-  <summary>JSON Example: filterSet </summary>
+JSON Example of `filterSet`, with a Simple Filter and a Boolean Concatenation Filter:
 
-
-</details>
+```json
+{
+  "filterSet": [
+    {
+      "key":"content.location",
+      "operation":"RADIUS",
+      "value": {
+        "center": [45,45],
+        "radius": 10
+      },
+      "negate": false
+    },
+    {
+      "booleanOperation": "AND",
+      "filters": [
+        {
+          "key": "tags",
+          "operation": "CONTAINS",
+          "value": "pic",
+          "negate": false,
+        },
+        {
+          "key": "tags",
+          "operation": "CONTAINS",
+          "value": "new",
+          "negate": false,
+        },
+      ],
+    },
+  ]
+}
+```
 
 ### Filter Types
 
