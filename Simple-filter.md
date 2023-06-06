@@ -64,3 +64,7 @@ where, `key` is a path to the variable, `operation` is the desired operation, `v
     <details>
       <summary>Example: AREA Filter </summary>
     </details>
+
+### Numbers operations
+
+### Boolean operations
