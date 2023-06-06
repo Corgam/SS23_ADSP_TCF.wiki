@@ -47,10 +47,7 @@ where, `key` is a path to the variable, `operation` is the desired operation, `v
           "key":"content.location",
           "operation":"RADIUS",
           "value": {
-            "center": {
-              "coordinates": [45,45],
-              "type": "Point"
-            },
+            "center": [45,45],
             "radius": 10
           },
           "negate": false
