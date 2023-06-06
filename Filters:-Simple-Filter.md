@@ -79,23 +79,96 @@ where, `key` is a path to the variable, `operation` is the desired operation, `v
     }
     ```
 
-### Number operations
+### Boolean operations
 
-- **EQ** - Returns all documents with the key equal to the provided value.
-- **EQ** - Returns all documents with the key equal to the provided value. 
-
+- **IS** - Returns all documents with the key **equal** to the provided boolean value.
 
     ```json
     {
       "filterSet": [
         {
           "key":"tags",
-          "operation":"CONTAINS",
-          "value": "pic"
+          "operation":"IS",
+          "value": true,
           "negate": false
         }
       ]
     }
     ```
 
-### Boolean operations
+### Number operations
+
+- **EQ** - Returns all documents with the key **equal** to the provided numerical value.
+
+    ```json
+    {
+      "filterSet": [
+        {
+          "key":"tags",
+          "operation":"EQ",
+          "value": 10,
+          "negate": false
+        }
+      ]
+    }
+    ```
+
+- **GT** - Returns all documents with the key **greater than** the provided numerical value. 
+
+    ```json
+    {
+      "filterSet": [
+        {
+          "key":"tags",
+          "operation":"GT",
+          "value": 50,
+          "negate": false
+        }
+      ]
+    }
+    ```
+
+- **GTE** - Returns all documents with the key **greater than or equal** to the provided numerical value. 
+
+    ```json
+    {
+      "filterSet": [
+        {
+          "key":"tags",
+          "operation":"GTE",
+          "value": 35,
+          "negate": false
+        }
+      ]
+    }
+    ```
+
+- **LT** - Returns all documents with the key **less than** the provided numerical value. 
+
+    ```json
+    {
+      "filterSet": [
+        {
+          "key":"tags",
+          "operation":"LT",
+          "value": 4,
+          "negate": false
+        }
+      ]
+    }
+    ```
+
+- **LTE** - Returns all documents with the key **less than or equal** to the provided numerical value. 
+
+    ```json
+    {
+      "filterSet": [
+        {
+          "key":"tags",
+          "operation":"LTE",
+          "value": 33,
+          "negate": false
+        }
+      ]
+    }
+    ```
