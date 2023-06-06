@@ -81,4 +81,21 @@ where, `key` is a path to the variable, `operation` is the desired operation, `v
 
 ### Number operations
 
+- **EQ** - Returns all documents with the key equal to the provided value.
+- **EQ** - Returns all documents with the key equal to the provided value. 
+
+
+    ```json
+    {
+      "filterSet": [
+        {
+          "key":"tags",
+          "operation":"CONTAINS",
+          "value": "pic"
+          "negate": false
+        }
+      ]
+    }
+    ```
+
 ### Boolean operations
