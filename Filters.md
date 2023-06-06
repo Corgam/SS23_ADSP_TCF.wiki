@@ -22,8 +22,8 @@ Indifferent from the number and type of filters, they all need to be inside the 
 * [Simple Filters](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Simple-Filter) - atomic filters containing only single operation
   * [String Operations](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Simple-Filter#string-operations) - CONTAINS, MATCHES
   * [Geo-data Operations](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Simple-Filter#geo-data-operations) - RADIUS, AREA
-  * [Number Operations](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Simple-Filter#number-operations)
-  * [Boolean Operations](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Simple-Filter#boolean-operations)
+  * [Number Operations](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Simple-Filter#number-operations) - EQ, GT, GTE, LT, LTE
+  * [Boolean Operations](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Simple-Filter#boolean-operations) - IS
 * [Boolean Filters](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Boolean-Concatenation) - filters supporting boolean concatenation
   * [AND Filters](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Boolean-Concatenation#and-filters) - boolean AND
   * [OR Filters](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Boolean-Concatenation#or-filters) - boolean OR
