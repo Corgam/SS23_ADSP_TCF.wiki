@@ -3,19 +3,20 @@ Examples of Datafile JSON objects supported by our backend for GET, POST, PUT an
 ### Referenced
 This data contains a URL to the resource: some media (picture, video, or sound file) or a data file of any format:
 ```
-title: string,
+title*: string,
 description: string,
-dataType: REFERENCED,
-tags: [string1, string2, ...],
-content: 
-  url: string,
-  mediaType: PHOTO | VIDEO | SOUNDFILE,
-  location:
-    type: "Point",
-    coordinates: [longitude, latitude]
+dataType*: REFERENCED,
+tags*: [string1, string2, ...],
+content*: 
+  url*: string,
+  mediaType*: PHOTO | VIDEO | SOUNDFILE,
+  location*:
+    type*: "Point",
+    coordinates*: [longitude, latitude]
 ```
-<details>
-  <summary>JSON Example</summary>
+with `*` keys required. 
+
+JSON Example
 
 ```json
 {
@@ -37,24 +38,25 @@ content:
   }
 }
 ```
-</details>
 
 ### Not Referenced
 This data contains data in the form of JSON Object or string:
 ```
-title: string,
+title*: string,
 description: string,
-dataType: NOTREFERENCED,
-tags: [string1, string2, ...],
-content: 
-  data:
+dataType*: NOTREFERENCED,
+tags*: [string1, string2, ...],
+content*: 
+  data*:
     jsonObject
   location:
     type: "Point",
     coordinates: [longitude, latitude]
 ```
-<details>
-  <summary>JSON Example</summary>
+with `*` keys required. 
+
+
+JSON Example
 
 ```json
 {
@@ -78,5 +80,3 @@ content:
   }
 }
 ```
-
-</details>
