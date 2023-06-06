@@ -7,41 +7,38 @@ negate: boolean
 ```
 where, `key` is a path to the variable, `operation` is the desired operation, `value` changes based on different operations and `negate` works like NOT boolean operation on the whole filter.
 
-<details>
-  <summary>Example: Basic filter </summary>
-
-```json
-{
-  "filterSet": [
-    {
-      "key":"tags",
-      "operation":"CONTAINS",
-      "value": "pic"
-      "negate": false
-    }
-  ]
-}
-```
-</details>
-
 ### String operations
-- **CONTAINS** - returns data containing the specified value
+- **CONTAINS** - returns data containing the specified value (regex search)
 
-    <details>
-      <summary>Example: CONTAINS Filter </summary>
-    </details>
+    ```json
+    {
+      "filterSet": [
+        {
+          "key":"tags",
+          "operation":"CONTAINS",
+          "value": "pic"
+          "negate": false
+        }
+      ]
+    }
+    ```
 
-- **MATCHES** - returns data the same as the specified value
+- **MATCHES** - returns data with value the same as the specified value
 
-    <details>
-      <summary>Example: MATCHES Filter </summary>
-    </details>
-
+    ```json
+    {
+      "filterSet": [
+        {
+          "key":"tags",
+          "operation":"MATCHES",
+          "value": "test"
+          "negate": false
+        }
+      ]
+    }
+    ```
 ### Geo-data operations
 - **RADIUS** - returns all geo-data in the radius of `r` of a specific point.
-
-    <details>
-      <summary>Example: RADIUS Filter </summary>
 
     ```json
     {
@@ -61,9 +58,6 @@ where, `key` is a path to the variable, `operation` is the desired operation, `v
       ]
     }
     ```
-
-
-    </details>
 
 - **AREA** - Returns all geo-data in a specified area (polygon)
 
