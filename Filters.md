@@ -6,7 +6,7 @@ Indifferent from the number and type of filters, they all need to be inside the 
 ```
 {
   "filterSet": [
-    filter, booleanFilter, filter2
+    <Simple or Boolean Concatenation filters>
   ]
 }
 ```
