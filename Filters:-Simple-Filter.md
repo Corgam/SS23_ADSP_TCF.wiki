@@ -56,11 +56,28 @@ where, `key` is a path to the variable, `operation` is the desired operation, `v
     }
     ```
 
-- **AREA** - Returns all geo-data in a specified area (polygon)
+- **AREA** - Returns all geo-data in a specified area (Polygon). The first and the last coordinates need to be the same in order to close the loop.
 
-    <details>
-      <summary>Example: AREA Filter </summary>
-    </details>
+    ```json
+    {
+      "filterSet": [
+        {
+          "key": "content.location",
+          "operation": "AREA",
+          "value": {
+            "vertices": [
+              [52.65215, 14.078649],
+              [52.097911, 13.618036],
+              [52.335128, 12.590001],
+              [52.896474, 13.110694],
+              [52.65215, 14.078649]
+            ],
+          },
+          "negate": false,
+        }
+      ]
+    }
+    ```
 
 ### Number operations
 
