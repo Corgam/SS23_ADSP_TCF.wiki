@@ -2,7 +2,10 @@ Welcome to the SS23_ADSP_TCF wiki!
 
 Here you can find all the necessary information about our TCF Project. Be sure to also read the `README` file.
 
-### Backend API Docs
+
+To see the documentation of all the endpoints, deploy the project and go to `localhost:8080/docs` to see the Swagger docs.
+
+### Backend - Objects documentation
 
 * [Datafile Object](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Datafiles)
   * [Referenced Datafile](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Datafiles#referenced) - supports additional media or data files 
