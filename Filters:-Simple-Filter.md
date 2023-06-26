@@ -16,7 +16,7 @@ where, `key` is a path to the variable, `operation` is the desired operation, `v
         {
           "key":"tags",
           "operation":"CONTAINS",
-          "value": "pic"
+          "value": "pic",
           "negate": false
         }
       ]
@@ -31,7 +31,7 @@ where, `key` is a path to the variable, `operation` is the desired operation, `v
         {
           "key":"tags",
           "operation":"MATCHES",
-          "value": "test"
+          "value": "test",
           "negate": false
         }
       ]
