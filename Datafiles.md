@@ -7,6 +7,7 @@ title*: string,
 description: string,
 dataType*: REFERENCED,
 tags*: [string1, string2, ...],
+dataSet*: string (one of the supported datasets or NONE)
 content*: 
   url*: string,
   mediaType*: PHOTO | VIDEO | SOUNDFILE,
@@ -26,6 +27,7 @@ JSON Example
   "tags": [
     "test","pic"
   ],
+  "dataSet": "NONE",
   "content": {
     "url": "someURLstring",
     "mediaType": "PHOTO",
@@ -46,6 +48,7 @@ title*: string,
 description: string,
 dataType*: NOTREFERENCED,
 tags*: [string1, string2, ...],
+dataSet*: string (one of the supported datasets or NONE)
 content*: 
   data*:
     jsonObject
@@ -66,6 +69,7 @@ JSON Example
   "tags": [
     "test", "pic"
   ],
+  "dataSet": "NONE",
   "content": {
     "data": {
       "data1": "Some data",
