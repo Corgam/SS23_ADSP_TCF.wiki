@@ -7,6 +7,7 @@ To see the documentation of all the endpoints, deploy the project and go to `loc
 
 ### Backend - Objects documentation
 
+* [Trace Object](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Traces)
 * [Datafile Object](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Datafiles)
   * [Referenced Datafile](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Datafiles#referenced) - supports additional media or data files 
   * [Not Referenced Datafile](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Datafiles#not-referenced) - supports JSON objects type data only
