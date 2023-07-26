@@ -8,6 +8,7 @@ description: string,
 dataType*: REFERENCED,
 tags*: [string1, string2, ...],
 dataSet*: string (one of the supported datasets or NONE)
+uploadID: ID created on dataset file upload. All datafiles with the same uploadID were created from a single file.
 content*: 
   url*: string,
   mediaType*: PHOTO | VIDEO | SOUNDFILE,
@@ -49,6 +50,7 @@ description: string,
 dataType*: NOTREFERENCED,
 tags*: [string1, string2, ...],
 dataSet*: string (one of the supported datasets or NONE)
+uploadID: ID created on dataset file upload. All datafiles with the same uploadID were created from a single file.
 content*: 
   data*:
     jsonObject
