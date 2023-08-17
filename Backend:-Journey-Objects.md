@@ -14,7 +14,7 @@ collections: array of collections
   title: string
   filterSet: Simple or Boolean Concatenation filters
 ```
-with `*` keys required, and more info about `filterSet` found [here](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters).
+with `*` keys required, and more info about `filterSet` found [here](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Filter-Objects).
 
 JSON Example
 
