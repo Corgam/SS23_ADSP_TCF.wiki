@@ -1,11 +1,12 @@
 Welcome to the SS23_ADSP_TCF wiki! 
 
-Here you can find all the necessary information about our TCF Project. Be sure to also read the `README` file.
+Here you can find all the necessary information about our TCF Project. Be sure to also read the `README` file. To see the documentation of all the endpoints, deploy the project and go to `localhost:8080/docs` to see the Swagger docs.
 
+### Backend
 
-To see the documentation of all the endpoints, deploy the project and go to `localhost:8080/docs` to see the Swagger docs.
+The structure of our Backend can be found [here](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend-Structure). 
 
-### Backend - Objects documentation
+Moreover, the documentation of specific JSON Objects can be read here:
 
 * [Journey Object](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Journey-Objects)
 * [Datafile Object](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Datafile-Objects)
@@ -20,3 +21,7 @@ To see the documentation of all the endpoints, deploy the project and go to `loc
   * [Boolean Concatenation Filters](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Filter-Objects#boolean-concatenation-filters) - filters supporting boolean concatenation
     * [AND Filters](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Filter-Objects#and-filters) - boolean AND
     * [OR Filters](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Filter-Objects#or-filters) - boolean OR
+
+### Frontend
+
+The structure of our Frontend can be found [here](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Frontend-Structure). 
