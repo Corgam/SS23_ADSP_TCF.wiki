@@ -1,6 +1,6 @@
-Journeys are JSON objects supported by our backend, which can be seen as a single node in the data exploration of a user. 
+Journeys are JSON objects supported by our backend, which can be seen as a collection of filters, i.e. exploration of data of a user. 
 
-In order to modify a Journey, it can be continued, thus creating a child of a given journey.
+A Journey can be continued (not modified), thus creating a child of a given journey.
 
 Each of the Journey contains the following fields:
 ```
