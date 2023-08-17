@@ -1,4 +1,4 @@
-Our Frontend is an AngularJS single-page application. It consists of multiple components, including user authentication, Journey creation and browsing, admin tools for individual datafiles, and upload of different data types and datasets. Our Frontend allows for using our backend in an easy-to-use and user-friendly way and can be treated as a proposition for further development. It also offers different visualizations for the queried result requested from the backend.
+Our Frontend is an AngularJS single-page application. It consists of multiple components, including user authentication, [Journey](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Journey-Objects) creation and browsing, admin tools for individual [Datafiles](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Datafile-Objects), and upload of different data types and datasets. Our Frontend allows for using our [Backend](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend-Structure) in an easy-to-use and user-friendly way and can be treated as a proposition for further development. It also offers different visualizations for the queried result requested from the Backend.
 
 ### Structure
 
