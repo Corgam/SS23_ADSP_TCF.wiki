@@ -7,16 +7,15 @@ To see the documentation of all the endpoints, deploy the project and go to `loc
 
 ### Backend - Objects documentation
 
-* [Journey Object](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Journeys)
-* [Datafile Object](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Datafiles)
-  * [Referenced Datafile](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Datafiles#referenced) - supports additional media or data files 
-  * [Not Referenced Datafile](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Datafiles#not-referenced) - supports JSON objects type data only
-* [Filter Object](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters)
-  * [Simple Filters](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Simple-Filter) - atomic filters containing only single operation
-    * [String Operations](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Simple-Filter#string-operations) - CONTAINS, MATCHES
-    * [Geo-data Operations](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Simple-Filter#geo-data-operations) - RADIUS, AREA
-    * [Boolean Operations](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Simple-Filter#boolean-operations) - IS
-    * [Number Operations](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Simple-Filter#number-operations) - EQ, GT, GTE, LT, LTE
-  * [Boolean Filters](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Boolean-Concatenation) - filters supporting boolean concatenation
-    * [AND Filters](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Boolean-Concatenation#and-filters) - boolean AND
-    * [OR Filters](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Boolean-Concatenation#or-filters) - boolean OR
+* [Journey Object](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Journey-Objects)
+* [Datafile Object](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Datafile-Objects)
+  * [Referenced Datafile](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Datafile-Objects#referenced) - supports additional media or data files 
+  * [Not Referenced Datafile](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Datafile-Objects#not-referenced) - supports JSON objects type data only
+* [Simple Filters](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Filter-Objects#simple-filters) - atomic filters containing only single operation
+  * [String Operations](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Filter-Objects#string-operations) - CONTAINS, MATCHES
+  * [Geo-data Operations](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Filter-Objects#geo-data-operations) - RADIUS, AREA
+  * [Boolean Operations](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Filter-Objects#boolean-operations) - IS
+  * [Number Operations](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Filter-Objects#number-operations) - EQ, GT, GTE, LT, LTE
+* [Boolean Concatenation Filters](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Filter-Objects#boolean-concatenation-filters) - filters supporting boolean concatenation
+  * [AND Filters](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Filter-Objects#and-filters) - boolean AND
+  * [OR Filters](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Backend:-Filter-Objects#or-filters) - boolean OR
