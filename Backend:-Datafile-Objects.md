@@ -1,5 +1,7 @@
 Examples of Datafile JSON objects supported by our backend for GET, POST, PUT and DELETE operations.
 
+Note: MongoDB appends multiple attributes to newly created documents, including the documents' IDs. Therefore, these are not described below and can be seen when receiving the documents or by reading [MongoDB's documentation](https://www.mongodb.com/docs/manual/core/document/).
+
 ### Referenced
 This data contains a URL to the resource: some media (picture, video, or sound file) or a data file of any format:
 ```
