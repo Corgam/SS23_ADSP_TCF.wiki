@@ -57,7 +57,11 @@ JSON Example of `filterSet`, with a Simple Filter and a Boolean Concatenation Fi
   * [AND Filters](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Boolean-Concatenation#and-filters) - boolean AND
   * [OR Filters](https://github.com/Corgam/SS23_ADSP_TCF/wiki/Filters:-Boolean-Concatenation#or-filters) - boolean OR
 
-### Boolean Concatenation Filters
+# Simple Filters
+
+
+
+# Boolean Concatenation Filters
 
 In order to use a boolean filter, a JSON object with the following key-value pairs needs to be provided:
 
