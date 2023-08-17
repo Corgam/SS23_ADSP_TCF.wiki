@@ -1,4 +1,4 @@
-Examples of Datafile JSON objects supported by our backend for GET, POST, PUT and DELETE operations.
+Datafile objects are the atomic documents supported by our backend database. They contain individual metadata as well as the actual data for a single data object. 
 
 Note: MongoDB appends multiple attributes to newly created documents, including the documents' IDs. Therefore, these are not described below and can be seen when receiving the documents or by reading [MongoDB's documentation](https://www.mongodb.com/docs/manual/core/document/).
 
