@@ -1,5 +1,3 @@
-# Frontend structure
-
 All of the code is situated within the `frontend/src` folder.
 
 - `app` includes the base application and different components, as well as routing logic
