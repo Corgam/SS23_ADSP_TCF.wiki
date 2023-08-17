@@ -1,3 +1,7 @@
+Our Frontend is an AngularJS single-page application. It consists of multiple components, including user authentication, Journey creation and browsing, admin tools for individual datafiles, and upload of different data types and datasets. Our Frontend allows for using our backend in an easy-to-use and user-friendly way and can be treated as a proposition for further development. It also offers different visualizations for the queried result requested from the backend.
+
+Structure:
+
 All of the code is situated within the `frontend/src` folder.
 
 - `app` includes the base application and different components, as well as routing logic
